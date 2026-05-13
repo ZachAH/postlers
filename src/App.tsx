@@ -253,6 +253,64 @@ function App() {
             animation: none !important;
           }
         }
+
+        @media (max-width: 640px) {
+  .logo-stroke {
+    -webkit-text-stroke: 1px rgba(59, 130, 246, 0.45);
+  }
+
+  .hero-wrap {
+    max-width: 100%;
+    padding-inline: 1.25rem;
+  }
+
+  .hero-top-line,
+  .hero-glow-line {
+    width: 96px !important;
+  }
+
+  .hero-title {
+    font-size: 3.2rem !important;
+    line-height: 0.9 !important;
+    letter-spacing: -0.06em !important;
+    text-shadow:
+      0 0 8px rgba(37, 99, 235, 0.28),
+      0 4px 16px rgba(0, 0, 0, 0.72) !important;
+  }
+
+  .hero-subtitle {
+    margin-top: 1.25rem !important;
+    max-width: 22rem !important;
+    font-size: 0.72rem !important;
+    line-height: 1.55 !important;
+    letter-spacing: 0.22em !important;
+  }
+
+  .hero-cta-group {
+    margin-top: 1.75rem !important;
+    width: 100%;
+  }
+
+  .hero-cta-group button {
+    width: 100%;
+  }
+
+  .hero-haze,
+  .hero-terrain {
+    opacity: 0.18 !important;
+    filter: blur(10px);
+  }
+
+  .performance-smoke,
+  .performance-ember,
+  .spark {
+    display: none !important;
+  }
+
+  .scroll-indicator {
+    display: none !important;
+  }
+}
       `}</style>
 
       <section className="relative h-screen w-full overflow-hidden bg-black">
